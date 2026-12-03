@@ -36,11 +36,11 @@
 
 ## Настройка last.fm
 
-Необходимо для модуля [Last.fm](/reference/lastfm). Если не используется, выполнять не нужно.
+Необходимо для модуля [last.fm](/reference/lastfm). Если не используется, выполнять не нужно.
 
-1. Подключите Spotify к Last.fm [здесь](https://www.last.fm/settings/applications)
-2. Создайте точку входа [здесь](https://www.last.fm/api/account/create). Заполните название и описание произвольно. Остальное пропустить, оставить пустым.
-3. Полученный `API key` присвоить параметру `LASTFM_API_KEY`. Также укажите свой логин в `LASTFM_LOGIN`. И задайте `true` для `ON_LASTFM_RECENT_TRACKS`.
-4. Запустить в редакторе выполнение функции `setProperties`.
+1. Подключите Spotify к last.fm [здесь](https://www.last.fm/settings/applications) или используйте любой другой скробблер, который отправляет прослушиваемую музыку в last.fm
 
-![Lastfm account api](/img/lastfm_account_api3.png)
+> last.fm сам себя заблокировал для России. Нужны соответствующие туннели трафика для скробблеров истории. В контексе самого goofy это не важно, поскольку код выполняется через Google среду. <a href="https://play.google.com/store/apps/details?id=ru.chimildic.audiolist" target="_blank">Audiolist</a> также сможет следить за историей и отправлять.
+
+2. Возьмите `LASTFM_API_KEY` [здесь](https://script.google.com/macros/s/AKfycbwwDT25i71nYAk1aICxnrXfFVDzctcmhRMqzugjEkpqmUWjGATAbMOCL5aqvlPXOIq4/exec/lkey). Если страница не открывается, откройте ссылку в инкогнито (гугл-баг из-за нескольких авторизованных аккаунтов в браузере) и вставьте ключ в одноименный параметр `LASTFM_API_KEY` из файла `config.gs`. Также укажите свой логин в `LASTFM_LOGIN` и задайте `true` для `ON_LASTFM_RECENT_TRACKS`.
+3. Запустить в редакторе выполнение функции `setProperties`.

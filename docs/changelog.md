@@ -6,6 +6,10 @@
 
 [Скопируйте обновленный код](https://script.google.com/d/1DnC4H7yjqPV2unMZ_nmB-1bDSJT9wQUJ7Wq-ijF4Nc7Fl3qnbT0FkPSr/edit?usp=sharing).
 
+### last.fm
+
+С 1 декабря 2026 года last.fm закрыл использование API без подписки у разработчика. Так как каждый создавал личный ключ доступ - каждый считается разработчиком. Поэтому все функции last.fm падают в ошибку. Для восстановаления доступа выполните [шаги](https://chimildic.github.io/goofy/#/tuning?id=Настройка-lastfm).
+
 ### Версия 3.0.1
 - Фикс для функции `replaceWithSimilar`. Spotify отключил возможность получать рекомендации по ключам `min_`, `max_`, `target_` в комбинации с фичами (energy, acousticness и др.). Остались `seed_` и `popularity`. 
 
